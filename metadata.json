@@ -1,0 +1,6 @@
+{
+  "name": "Task Flow",
+  "description": "A clean, modern to-do list app with dashboard statistics, smart filters, and on-device persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
